@@ -1,0 +1,6 @@
+name = "atf-contact-worker"
+main = "index.js"
+compatibility_date = "2026-05-30"
+
+# Stel de API-sleutel in als secret (nooit in dit bestand):
+# wrangler secret put RESEND_API_KEY

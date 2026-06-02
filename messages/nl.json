@@ -1,0 +1,208 @@
+{
+  "nav": {
+    "home": "Home",
+    "projects": "Projecten",
+    "contact": "Contact",
+    "cta": "Plan een gesprek",
+    "ariaHome": "Naar home",
+    "ariaClose": "Sluit menu",
+    "ariaOpen": "Open menu"
+  },
+  "hero": {
+    "heading1": "Kwaliteit in",
+    "heading2": "elk",
+    "heading3": "detail.",
+    "description": "Specialist in badkamer- en toiletrenovaties, binnenrenovaties en herstelwerk. Strak vakmanschap voor woningen in Zuid-Holland en omgeving.",
+    "cta": "Plan een kennismaking",
+    "ctaSecondary": "Bekijk projecten",
+    "scroll": "Scroll",
+    "trust": "KvK-geregistreerd · Lokaal vakmanschap"
+  },
+  "about": {
+    "eyebrow": "Over Mij",
+    "heading1": "Een scheve tegel?",
+    "heading2": "Daar slaap ik slecht van.",
+    "photoAlts": [
+      "Arne Flach — ATF Bouw & Renovatie",
+      "Sloopwerk aan de muur",
+      "Hamerboren",
+      "Tegels opmeten",
+      "Slijpen buitenmuur",
+      "Gereedschap",
+      "Arne aan het werk",
+      "Slijpen tegels"
+    ],
+    "paragraphs": [
+      "Mijn naam is Arne en ik ben de oprichter van ATF Bouw & Renovatie. Met ruim 4,5 jaar ervaring in de bouwsector heb ik van mijn passie mijn werk gemaakt.",
+      "Ik ben gestart als zelfstandig ondernemer omdat ik graag voor mezelf wil werken, uitdagingen leuk vind en veel voldoening haal uit het leveren van kwaliteit waar klanten echt blij van worden.",
+      "Voor mij draait een project niet alleen om het eindresultaat, maar ook om duidelijke communicatie, betrouwbaarheid en een nette samenwerking van begin tot eind. Wanneer een project daarom vraagt, werk ik samen met ervaren vakmensen uit mijn netwerk.",
+      "Mijn doel: strak vakwerk leveren waar klanten tevreden mee zijn."
+    ]
+  },
+  "services": {
+    "eyebrow": "Specialiteiten",
+    "heading1": "Drie specialiteiten,",
+    "heading2": "één",
+    "heading3": "standaard.",
+    "bath": {
+      "number": "01",
+      "title": "Badkamer & toilet",
+      "description": "Volledige renovaties van sanitair tot tegelwerk. Strak, modern, jarenlang mee."
+    },
+    "indoor": {
+      "number": "02",
+      "title": "Renovaties binnenshuis",
+      "description": "Hal, kantoor of woonkamer: slimmere indeling en strakke afwerking voor elke ruimte."
+    },
+    "repair": {
+      "number": "03",
+      "title": "Herstelwerk",
+      "description": "Van lekkages tot houtwerk en straatwerk. Snel, vakkundig en netjes afgewerkt."
+    }
+  },
+  "projects": {
+    "eyebrow": "Recent werk",
+    "heading1": "Projecten waar ik",
+    "heading2": "trots",
+    "heading3": "op ben.",
+    "viewAll": "Alle projecten",
+    "pageEyebrow": "Werk",
+    "pageHeading": "Projecten",
+    "pageDescription": "Elk project is anders. Andere ruimte, andere wensen, andere details. Wat hetzelfde blijft: strak vakwerk, netjes afgewerkt tot in de hoeken."
+  },
+  "projectDetail": {
+    "backLink": "Alle projecten",
+    "beforeAfter": "Voor & na",
+    "before": "Voor",
+    "after": "Na",
+    "prevProject": "Vorig project",
+    "nextProject": "Volgend project",
+    "ctaHeading1": "Soortgelijk project?",
+    "ctaHeading2": "Plan een gesprek.",
+    "ctaButton": "Neem contact op"
+  },
+  "cta": {
+    "eyebrow": "Kennismaken",
+    "heading1": "Zullen we",
+    "heading2": "kennismaken?",
+    "description": "Een goed gesprek begint met luisteren. Vertel me over je project, dan kijk ik graag mee.",
+    "button": "Plan een gesprek",
+    "buttonSecondary": "Of mail direct"
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "heading1": "Vertel me over",
+    "heading2": "je",
+    "heading3": "project.",
+    "description": "Een eerste gesprek is vrijblijvend. Ik bespreek met je wat je wensen zijn, wat realistisch is en hoe een project eruit zou kunnen zien.",
+    "infoTitle": "Contactgegevens",
+    "locationLabel": "Vestiging",
+    "serviceArea": "Werkgebied: {region}",
+    "emailLabel": "E-mail",
+    "phoneLabel": "Telefoon",
+    "comingSoon": "Binnenkort beschikbaar",
+    "companyLabel": "Bedrijfsgegevens",
+    "quickReply": "Snelle reactie"
+  },
+  "form": {
+    "nameLabel": "Naam",
+    "namePlaceholder": "Volledige naam",
+    "emailLabel": "E-mail",
+    "emailPlaceholder": "naam@voorbeeld.nl",
+    "phoneLabel": "Telefoon",
+    "phonePlaceholder": "06 12 34 56 78",
+    "projectTypeLabel": "Type project",
+    "projectTypePlaceholder": "Kies een optie",
+    "messageLabel": "Bericht",
+    "messagePlaceholder": "Vertel kort iets over je project.",
+    "optional": "(optioneel)",
+    "submit": "Verstuur bericht",
+    "submitting": "Versturen…",
+    "successTitle": "Bedankt voor je bericht.",
+    "successBody": "Ik neem binnen één werkdag contact met je op om je project door te spreken.",
+    "sendAnother": "Nog een bericht versturen →",
+    "errorAlert": "Er ging iets mis. Probeer het opnieuw of mail direct naar arneflach@atfbouw-renovatie.nl",
+    "projectTypes": ["Badkamer", "Toilet", "Binnenrenovatie", "Herstelwerk", "Anders"]
+  },
+  "imageCarousel": {
+    "prev": "Vorige foto",
+    "next": "Volgende foto"
+  },
+  "whatsapp": {
+    "label": "WhatsApp",
+    "ariaLabel": "Chat via WhatsApp"
+  },
+  "footer": {
+    "contactTitle": "Contact",
+    "navTitle": "Navigatie",
+    "tagline": "{slogan}. Gevestigd in {location}, werkzaam in {region}.",
+    "copyright": "Alle rechten voorbehouden.",
+    "privacyLink": "Privacyverklaring"
+  },
+  "privacy": {
+    "eyebrow": "Juridisch",
+    "heading": "Privacyverklaring",
+    "intro": "Bij ATF Bouw & Renovatie ga ik zorgvuldig om met uw persoonsgegevens. In deze verklaring leg ik uit welke gegevens ik verzamel, waarom ik dat doe en wat uw rechten zijn.",
+    "lastUpdated": "Laatste update: 25 mei 2026",
+    "s1Title": "Wie ben ik?",
+    "s1Body": "ATF Bouw & Renovatie is een eenmanszaak gevestigd in Hendrik-Ido-Ambacht, werkzaam in Zuid-Holland en omgeving. Ik ben verantwoordelijk voor de verwerking van uw persoonsgegevens op deze website.",
+    "s1Details": [
+      "Bedrijfsnaam: ATF Bouw & Renovatie",
+      "Vestiging: Hendrik-Ido-Ambacht",
+      "KvK: 94604479",
+      "BTW: NL005094844B26",
+      "E-mail: arneflach@atfbouw-renovatie.nl"
+    ],
+    "s2Title": "Persoonsgegevens die ik verwerk",
+    "s2Lead": "ATF Bouw & Renovatie verwerkt uw persoonsgegevens doordat u gebruik maakt van mijn diensten en/of omdat u deze zelf aan mij verstrekt. Hieronder vindt u een overzicht van de persoonsgegevens die ik verwerk:",
+    "s2Items": [
+      "Voor- en achternaam",
+      "E-mailadres",
+      "Telefoonnummer (optioneel)",
+      "Type project",
+      "Bericht of omschrijving van uw project"
+    ],
+    "s2Outro": "Ik verzamel uitsluitend gegevens die u zelf via het contactformulier invult. Ik maak geen gebruik van tracking-software.",
+    "s3Title": "Bijzondere persoonsgegevens",
+    "s3Body": "Mijn website heeft niet de intentie gegevens te verzamelen over bezoekers jonger dan 16 jaar, tenzij zij toestemming hebben van ouders of voogd. Als u er van overtuigd bent dat ik zonder die toestemming persoonsgegevens heb verzameld over een minderjarige, neem dan contact met mij op via arneflach@atfbouw-renovatie.nl. Ik verwijder deze informatie dan zo snel mogelijk.",
+    "s4Title": "Waarvoor gebruik ik uw gegevens?",
+    "s4Body": "Ik gebruik uw persoonsgegevens uitsluitend om contact met u op te nemen en, indien gewenst, een vrijblijvende afspraak in te plannen. Ik gebruik uw gegevens nooit voor andere doeleinden zoals marketing of doorverkoop aan derden. De rechtsgrondslag voor deze verwerking is mijn gerechtvaardigd belang: u heeft zelf contact opgenomen en ik verwerk uw gegevens uitsluitend om uw vraag te beantwoorden.",
+    "s5Title": "Geautomatiseerde besluitvorming",
+    "s5Body": "ATF Bouw & Renovatie maakt geen gebruik van geautomatiseerde besluitvorming. Er worden geen besluiten genomen op basis van geautomatiseerde verwerkingen die aanzienlijke gevolgen voor u kunnen hebben.",
+    "s6Title": "Hoe lang bewaar ik uw gegevens?",
+    "s6Body": "Ik bewaar uw persoonsgegevens niet langer dan nodig. Na het laatste contact met u worden uw gegevens maximaal één jaar bewaard. Daarna worden ze verwijderd, tenzij een wettelijke bewaarplicht anders vereist.",
+    "s7Title": "Met wie deel ik uw gegevens?",
+    "s7Body": "Ik verstrek uw persoonsgegevens niet aan derden, tenzij dit nodig is voor de uitvoering van mijn diensten of wanneer ik wettelijk verplicht ben dit te doen, bijvoorbeeld op verzoek van overheidsinstanties.",
+    "s8Title": "Cookies",
+    "s8Body": "Ik maak geen gebruik van cookies of vergelijkbare technieken om uw persoonsgegevens te verzamelen.",
+    "s9Title": "Gegevens inzien, aanpassen of verwijderen",
+    "s9Lead": "Op grond van de AVG heeft u de volgende rechten ten aanzien van uw persoonsgegevens:",
+    "s9Items": [
+      "Recht op inzage — u mag opvragen welke gegevens ik van u verwerk",
+      "Recht op correctie — u mag onjuiste gegevens laten corrigeren",
+      "Recht op verwijdering — u mag vragen uw gegevens te verwijderen",
+      "Recht op bezwaar — u mag bezwaar maken tegen de verwerking van uw gegevens",
+      "Recht op gegevensoverdraagbaarheid — u kunt verzoeken uw gegevens in een gangbaar formaat te ontvangen",
+      "Recht op klacht — u kunt een klacht indienen bij de Autoriteit Persoonsgegevens"
+    ],
+    "s9Outro": "U kunt een verzoek indienen via arneflach@atfbouw-renovatie.nl. Ter verificatie kan ik u vragen een kopie van uw identiteitsbewijs mee te sturen — maak daarin uw BSN, pasfoto en paspoortnummer onleesbaar. Ik reageer binnen vier weken op uw verzoek. Een klacht kunt u indienen bij de Autoriteit Persoonsgegevens via autoriteitpersoonsgegevens.nl.",
+    "s10Title": "Hoe beveilig ik uw gegevens?",
+    "s10Body": "Ik neem de bescherming van uw gegevens serieus en neem passende technische en organisatorische maatregelen om misbruik, verlies, onbevoegde toegang en ongeoorloofde wijziging te voorkomen. Als u vermoedt dat uw gegevens niet goed beveiligd zijn of als er aanwijzingen zijn van misbruik, neem dan contact op via arneflach@atfbouw-renovatie.nl.",
+    "s11Title": "Wijzigingen in deze verklaring",
+    "s11Body": "Ik kan deze privacyverklaring aanpassen. De meest actuele versie staat altijd op deze pagina. De datum bovenaan geeft aan wanneer de verklaring voor het laatst is bijgewerkt."
+  },
+  "error": {
+    "heading": "Er is iets misgegaan",
+    "description": "Probeer de pagina opnieuw te laden of ga terug naar de homepage.",
+    "retry": "Opnieuw proberen"
+  },
+  "notFound": {
+    "eyebrow": "404",
+    "heading1": "Deze pagina is er",
+    "heading2": "niet",
+    "heading3": ".",
+    "description": "Misschien is de link verouderd. Ga terug naar de homepage of bekijk de projecten.",
+    "home": "Naar home",
+    "projects": "Bekijk projecten →"
+  }
+}
