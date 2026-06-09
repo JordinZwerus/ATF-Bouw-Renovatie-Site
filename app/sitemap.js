@@ -1,5 +1,7 @@
 import { getAllProjects } from '@/lib/projects/get-all-projects';
 
+export const dynamic = 'force-static';
+
 const baseUrl = 'https://atfbouwenrenovatie.nl';
 
 export default function sitemap() {

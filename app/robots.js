@@ -1,3 +1,5 @@
+export const dynamic = 'force-static';
+
 const baseUrl = 'https://atfbouwenrenovatie.nl';
 
 export default function robots() {
