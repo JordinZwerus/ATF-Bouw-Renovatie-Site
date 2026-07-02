@@ -12,7 +12,6 @@ const PHOTO_SRCS = [
   '/profile/IMG_4244.jpeg',
   '/profile/IMG_4274.jpeg',
   '/profile/IMG_4288.jpeg',
-  '/profile/IMG_4298.jpeg',
   '/profile/IMG_4302.jpeg',
 ];
 

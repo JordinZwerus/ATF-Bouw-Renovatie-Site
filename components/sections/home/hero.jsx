@@ -1,21 +1,28 @@
 'use client';
 
-import { motion, useMotionValue, useSpring } from 'framer-motion';
+import { motion, useMotionValue, useReducedMotion, useSpring } from 'framer-motion';
 import { ArrowRight, ShieldCheck } from 'lucide-react';
 import { useTranslations } from 'next-intl';
+import { useRef } from 'react';
 import { Button } from '@/components/ui/button';
-import { company } from '@/lib/content';
 import { EASING } from '@/lib/utils';
 
 export const Hero = () => {
   const t = useTranslations('hero');
+  const prefersReducedMotion = useReducedMotion();
 
   const mouseX = useMotionValue(0);
   const mouseY = useMotionValue(0);
   const springX = useSpring(mouseX, { stiffness: 30, damping: 20 });
   const springY = useSpring(mouseY, { stiffness: 30, damping: 20 });
+  const isCoarsePointerRef = useRef(null);
 
   const handleMouseMove = (event) => {
+    if (isCoarsePointerRef.current === null) {
+      isCoarsePointerRef.current = window.matchMedia('(pointer: coarse)').matches;
+    }
+    if (prefersReducedMotion || isCoarsePointerRef.current) return;
+
     const cx = event.currentTarget.offsetWidth / 2;
     const cy = event.currentTarget.offsetHeight / 2;
     mouseX.set(((event.clientX - cx) / cx) * 22);
@@ -24,7 +31,7 @@ export const Hero = () => {
 
   return (
     <section
-      className="relative flex min-h-screen flex-col items-center justify-center overflow-hidden"
+      className="relative flex min-h-dvh flex-col items-center justify-center overflow-hidden"
       onMouseMove={handleMouseMove}
     >
       <motion.div
@@ -37,15 +44,6 @@ export const Hero = () => {
       </motion.div>
 
       <div className="relative z-10 mx-auto flex w-full max-w-5xl flex-col items-center px-6 pt-28 text-center md:px-10 md:pt-32">
-        <motion.span
-          initial={{ opacity: 0, y: 12 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, ease: EASING }}
-          className="eyebrow mb-10"
-        >
-          {company.name}
-        </motion.span>
-
         <motion.h1
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
