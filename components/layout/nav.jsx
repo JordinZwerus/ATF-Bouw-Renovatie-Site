@@ -26,7 +26,8 @@ export const Nav = () => {
     <header className="fixed left-0 right-0 top-0 z-50 px-6 py-5 md:px-10 md:py-7">
       <nav className="mx-auto flex max-w-7xl items-center justify-between">
         <Link href="/" className="flex items-center" aria-label={t('ariaHome')}>
-          <Logo />
+          <Logo variant="single" className="h-10 md:hidden" />
+          <Logo variant="full" className="hidden md:block" />
         </Link>
 
         <ul className="hidden items-center gap-0.5 rounded-full px-2 py-2 liquid-glass md:flex">
@@ -50,7 +51,7 @@ export const Nav = () => {
 
         <Link
           href="/contact"
-          className="hidden items-center rounded-full px-5 py-2.5 text-[11px] font-medium uppercase tracking-[0.12em] text-white/70 liquid-glass transition-colors duration-200 hover:text-white md:inline-flex"
+          className="hidden items-center rounded-full bg-[var(--color-accent)] px-5 py-2.5 text-[11px] font-medium uppercase tracking-[0.12em] text-white transition-all duration-200 hover:scale-[1.03] hover:bg-[var(--color-accent-dark)] hover:shadow-[0_0_28px_6px_rgba(201,169,97,0.35)] active:scale-[0.97] md:inline-flex"
         >
           {t('cta')}
         </Link>
@@ -92,7 +93,7 @@ export const Nav = () => {
                 <Link
                   href="/contact"
                   onClick={close}
-                  className="flex h-11 items-center justify-center rounded-full bg-[var(--color-accent)] px-6 text-sm font-medium text-white transition-all hover:bg-[var(--color-accent-dark)]"
+                  className="flex h-11 items-center justify-center rounded-full bg-[var(--color-accent)] px-6 text-sm font-medium text-white transition-all hover:scale-[1.03] hover:bg-[var(--color-accent-dark)] hover:shadow-[0_0_28px_6px_rgba(201,169,97,0.35)] active:scale-[0.97]"
                 >
                   {t('cta')}
                 </Link>

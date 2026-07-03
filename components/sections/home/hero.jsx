@@ -71,7 +71,7 @@ export const Hero = () => {
             href="/contact"
             variant="primary"
             size="lg"
-            className="group hover:scale-[1.03] hover:shadow-[0_0_32px_4px_rgba(255,255,255,0.12)] active:scale-[0.97]"
+            className="group hover:scale-[1.03] hover:shadow-[0_0_32px_4px_rgba(201,169,97,0.35)] active:scale-[0.97]"
           >
             {t('cta')}
             <ArrowRight size={16} className="transition-transform duration-300 group-hover:translate-x-1" />

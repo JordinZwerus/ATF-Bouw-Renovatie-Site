@@ -33,7 +33,7 @@ export default {
       return json({ error: 'Ongeldige aanvraag.' }, 400);
     }
 
-    const { name, email, phone, projectType, message } = body ?? {};
+    const { name, email, phone, projectType, message, attachments } = body ?? {};
 
     if (!name || typeof name !== 'string' || name.length < 1 || name.length > 100)
       return json({ error: 'Ongeldige invoer.' }, 400);
@@ -45,6 +45,27 @@ export default {
       return json({ error: 'Ongeldige invoer.' }, 400);
     if (!message || typeof message !== 'string' || message.length < 1 || message.length > 5000)
       return json({ error: 'Ongeldige invoer.' }, 400);
+
+    const MAX_ATTACHMENTS = 4;
+    const MAX_ATTACHMENT_BASE64_LENGTH = 7_000_000; // ~5MB binary
+
+    let resendAttachments;
+    if (attachments != null) {
+      if (!Array.isArray(attachments) || attachments.length > MAX_ATTACHMENTS)
+        return json({ error: 'Ongeldige bijlagen.' }, 400);
+
+      const isValidAttachment = ({ filename, content } = {}) =>
+        typeof filename === 'string' &&
+        filename.length >= 1 &&
+        filename.length <= 200 &&
+        typeof content === 'string' &&
+        content.length >= 1 &&
+        content.length <= MAX_ATTACHMENT_BASE64_LENGTH;
+
+      if (!attachments.every(isValidAttachment)) return json({ error: 'Ongeldige bijlagen.' }, 400);
+
+      resendAttachments = attachments.map(({ filename, content }) => ({ filename, content }));
+    }
 
     const res = await fetch('https://api.resend.com/emails', {
       method: 'POST',
@@ -87,6 +108,7 @@ export default {
             </table>
           </div>
         `,
+        ...(resendAttachments && { attachments: resendAttachments }),
       }),
     });
 

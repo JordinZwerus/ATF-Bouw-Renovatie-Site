@@ -24,7 +24,7 @@ export const SendButton = ({ type = 'button', disabled = false, onClick, label }
     onClick={onClick}
     initial="rest"
     whileHover="hover"
-    className="flex cursor-pointer items-center overflow-hidden rounded-2xl bg-[var(--color-accent)] px-5 py-2.5 pl-[0.9em] text-base font-medium text-white transition-colors duration-200 active:scale-95 hover:bg-[var(--color-accent-dark)] disabled:cursor-not-allowed disabled:opacity-50"
+    className="flex cursor-pointer items-center overflow-hidden rounded-2xl bg-[var(--color-accent)] px-5 py-2.5 pl-[0.9em] text-base font-medium text-white transition-all duration-200 hover:scale-[1.03] hover:bg-[var(--color-accent-dark)] hover:shadow-[0_0_28px_6px_rgba(201,169,97,0.35)] active:scale-95 disabled:cursor-not-allowed disabled:opacity-50"
   >
     <motion.svg
       xmlns="http://www.w3.org/2000/svg"
