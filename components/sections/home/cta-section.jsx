@@ -4,6 +4,7 @@ import Link from 'next/link';
 import { motion } from 'framer-motion';
 import { ArrowRight, Mail } from 'lucide-react';
 import { useTranslations } from 'next-intl';
+import { WhatsAppButton } from '@/components/ui/whatsapp-button';
 import { company } from '@/lib/content';
 import { EASING } from '@/lib/utils';
 
@@ -101,13 +102,17 @@ export const CTASection = () => {
                 <ArrowRight size={15} className="transition-transform duration-300 group-hover:translate-x-1" />
               </Link>
 
-              <a
-                href={`mailto:${company.email}`}
-                className="group inline-flex h-14 items-center gap-2.5 rounded-full border border-white/8 px-8 text-sm font-medium text-[var(--color-ink-soft)] transition-all duration-200 hover:border-white/18 hover:text-[var(--color-ink)]"
-              >
-                <Mail size={14} className="shrink-0 text-[var(--color-accent-light)]" />
-                {t('buttonSecondary')}
-              </a>
+              <div className="flex items-center gap-4">
+                <WhatsAppButton />
+
+                <a
+                  href={`mailto:${company.email}`}
+                  className="group inline-flex h-11 items-center gap-2.5 rounded-full border border-white/8 px-5 text-sm font-medium text-[var(--color-ink-soft)] transition-all duration-200 hover:border-white/18 hover:text-[var(--color-ink)]"
+                >
+                  <Mail size={14} className="shrink-0 text-[var(--color-accent-light)]" />
+                  {t('buttonSecondary')}
+                </a>
+              </div>
             </motion.div>
           </div>
         </motion.div>

@@ -67,7 +67,7 @@
     "viewAll": "Alle projecten",
     "pageEyebrow": "Werk",
     "pageHeading": "Projecten",
-    "pageDescription": "Elk project is anders. Andere ruimte, andere wensen, andere details. Wat hetzelfde blijft: strak vakwerk, netjes afgewerkt tot in de hoeken."
+    "pageDescription": "Elk project is anders. Andere ruimte, andere wensen, andere details. Wat hetzelfde blijft: strak vakwerk, netjes afgewerkt tot in de puntjes."
   },
   "projectDetail": {
     "backLink": "Alle projecten",
@@ -78,7 +78,8 @@
     "nextProject": "Volgend project",
     "ctaHeading1": "Soortgelijk project?",
     "ctaHeading2": "Plan een gesprek.",
-    "ctaButton": "Neem contact op"
+    "ctaButton": "Neem contact op",
+    "ctaButtonSecondary": "Of mail direct"
   },
   "cta": {
     "eyebrow": "Kennismaken",
@@ -155,7 +156,7 @@
     "eyebrow": "Juridisch",
     "heading": "Privacyverklaring",
     "intro": "Bij ATF Bouw & Renovatie ga ik zorgvuldig om met uw persoonsgegevens. In deze verklaring leg ik uit welke gegevens ik verzamel, waarom ik dat doe en wat uw rechten zijn.",
-    "lastUpdated": "Laatste update: 25 mei 2026",
+    "lastUpdated": "Laatste update: 4 juli 2026",
     "s1Title": "Wie ben ik?",
     "s1Body": "ATF Bouw & Renovatie is een eenmanszaak gevestigd in Hendrik-Ido-Ambacht, werkzaam in Zuid-Holland en omgeving. Ik ben verantwoordelijk voor de verwerking van uw persoonsgegevens op deze website.",
     "s1Details": [
@@ -172,7 +173,8 @@
       "E-mailadres",
       "Telefoonnummer (optioneel)",
       "Type project",
-      "Bericht of omschrijving van uw project"
+      "Bericht of omschrijving van uw project",
+      "Foto's van uw project (optioneel)"
     ],
     "s2Outro": "Ik verzamel uitsluitend gegevens die u zelf via het contactformulier invult. Ik maak geen gebruik van tracking-software.",
     "s3Title": "Bijzondere persoonsgegevens",
@@ -182,7 +184,7 @@
     "s5Title": "Geautomatiseerde besluitvorming",
     "s5Body": "ATF Bouw & Renovatie maakt geen gebruik van geautomatiseerde besluitvorming. Er worden geen besluiten genomen op basis van geautomatiseerde verwerkingen die aanzienlijke gevolgen voor u kunnen hebben.",
     "s6Title": "Hoe lang bewaar ik uw gegevens?",
-    "s6Body": "Ik bewaar uw persoonsgegevens niet langer dan nodig. Na het laatste contact met u worden uw gegevens maximaal één jaar bewaard. Daarna worden ze verwijderd, tenzij een wettelijke bewaarplicht anders vereist.",
+    "s6Body": "Ik bewaar uw persoonsgegevens niet langer dan nodig voor het doel waarvoor ze zijn verzameld. Uw projectgegevens, bericht en eventuele foto's bewaar ik maximaal één jaar na het laatste contact, tenzij een wettelijke bewaarplicht een langere termijn vereist. Uw naam, e-mailadres en telefoonnummer bewaar ik voor onbepaalde tijd, zodat ik u ook later nog kan bereiken over uw project. U kunt op elk moment vragen om deze gegevens te laten verwijderen, zie hiervoor 'Gegevens inzien, aanpassen of verwijderen'.",
     "s7Title": "Met wie deel ik uw gegevens?",
     "s7Body": "Ik verstrek uw persoonsgegevens niet aan derden, tenzij dit nodig is voor de uitvoering van mijn diensten of wanneer ik wettelijk verplicht ben dit te doen, bijvoorbeeld op verzoek van overheidsinstanties.",
     "s8Title": "Cookies",

@@ -1,13 +1,15 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { ArrowLeft, ArrowRight, MapPin, Hammer } from 'lucide-react';
+import { ArrowLeft, ArrowRight, Mail, MapPin, Hammer } from 'lucide-react';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { getAllProjects } from '@/lib/projects/get-all-projects';
 import { getProject } from '@/lib/projects/get-project';
 import { getAdjacentProjects } from '@/lib/projects/get-adjacent-projects';
 import { getProjectImages } from '@/lib/projects/get-project-images';
 import { ImageCarousel } from '@/components/ui/image-carousel';
+import { WhatsAppButton } from '@/components/ui/whatsapp-button';
+import { company } from '@/lib/content';
 import { cn } from '@/lib/utils';
 
 const NavArrow = ({ href, label, direction }) => {
@@ -191,13 +193,27 @@ export default async function ProjectDetailPage({ params }) {
                 {td('ctaHeading1')} <span className="accent-italic">{td('ctaHeading2')}</span>
               </h2>
 
-              <Link
-                href="/contact"
-                className="inline-flex h-14 items-center gap-2 self-start whitespace-nowrap rounded-full bg-white px-8 text-sm font-medium text-black transition-all duration-200 hover:scale-[1.03] hover:shadow-[0_0_24px_2px_rgba(255,255,255,0.12)] active:scale-[0.97]"
-              >
-                {td('ctaButton')}
-                <ArrowRight size={16} />
-              </Link>
+              <div className="flex flex-col items-start gap-5 md:items-end">
+                <Link
+                  href="/contact"
+                  className="group inline-flex h-14 items-center gap-2 self-start whitespace-nowrap rounded-full bg-white px-8 text-sm font-medium text-black transition-all duration-200 hover:scale-[1.03] hover:shadow-[0_0_24px_2px_rgba(255,255,255,0.12)] active:scale-[0.97] md:self-end"
+                >
+                  {td('ctaButton')}
+                  <ArrowRight size={16} className="transition-transform duration-300 group-hover:translate-x-1" />
+                </Link>
+
+                <div className="flex flex-wrap items-center gap-4">
+                  <WhatsAppButton />
+
+                  <a
+                    href={`mailto:${company.email}`}
+                    className="group inline-flex h-11 items-center gap-2.5 rounded-full border border-white/8 px-5 text-sm font-medium text-[var(--color-ink-soft)] transition-all duration-200 hover:border-white/18 hover:text-[var(--color-ink)]"
+                  >
+                    <Mail size={14} className="shrink-0 text-[var(--color-accent-light)]" />
+                    {td('ctaButtonSecondary')}
+                  </a>
+                </div>
+              </div>
             </div>
           </div>
         </div>
