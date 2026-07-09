@@ -15,7 +15,7 @@ const SLIDE_VARIANTS = {
 
 const NAV_BTN = cn(
   'absolute top-1/2 -translate-y-1/2 flex h-9 w-9 items-center justify-center',
-  'rounded-full bg-black/40 text-white/80 backdrop-blur-sm transition-colors hover:bg-black/60 hover:text-white'
+  'rounded-full bg-black/40 text-white/90 backdrop-blur-sm transition-colors hover:bg-black/60 hover:text-white'
 );
 
 export const ImageCarousel = ({ images = [], label, gradient }) => {
@@ -38,7 +38,7 @@ export const ImageCarousel = ({ images = [], label, gradient }) => {
           backgroundImage: `linear-gradient(160deg, ${gradient?.from ?? '#2c2c2c'}, ${gradient?.to ?? '#1a1a1a'})`,
         }}
       >
-        <span className="m-5 text-xs uppercase tracking-[0.2em] text-white/70">{label}</span>
+        <span className="m-5 text-xs uppercase tracking-[0.2em] text-white/90">{label}</span>
       </div>
     );
   }
@@ -69,12 +69,12 @@ export const ImageCarousel = ({ images = [], label, gradient }) => {
       <div className="pointer-events-none absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-black/60 to-transparent" />
 
       <div className="pointer-events-none absolute bottom-4 left-4 flex items-center gap-3">
-        <span className="rounded-full bg-black/30 px-3 py-1 text-xs uppercase tracking-[0.2em] text-white/80 backdrop-blur-sm">
+        <span className="rounded-full bg-black/30 px-3 py-1 text-xs uppercase tracking-[0.2em] text-white/90 backdrop-blur-sm">
           {label}
         </span>
 
         {total > 1 && (
-          <span className="tabular-nums text-xs text-white/50">
+          <span className="tabular-nums text-xs text-white/75">
             {index + 1} / {total}
           </span>
         )}

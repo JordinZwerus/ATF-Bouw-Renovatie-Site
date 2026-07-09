@@ -37,13 +37,13 @@ const Field = ({ label, name, optional, required, error, children }) => (
       htmlFor={name}
       className={cn(
         'mb-2 block text-xs font-medium uppercase',
-        'tracking-[0.08em] text-[var(--color-muted)]'
+        'tracking-[0.08em] text-[var(--color-ink-dim)]'
       )}
     >
       {label}
       {required && <span className="ml-0.5 text-[var(--color-accent)]">*</span>}
       {optional && (
-        <span className="ml-1.5 normal-case tracking-normal text-[var(--color-muted)]/60">
+        <span className="ml-1.5 normal-case tracking-normal text-[var(--color-muted)]/85">
           {optional}
         </span>
       )}
@@ -277,10 +277,10 @@ export const ContactForm = () => {
             <div>
               <label
                 htmlFor="images"
-                className="mb-2 block text-xs font-medium uppercase tracking-[0.08em] text-[var(--color-muted)]"
+                className="mb-2 block text-xs font-medium uppercase tracking-[0.08em] text-[var(--color-ink-dim)]"
               >
                 {t('imagesLabel')}
-                <span className="ml-1.5 normal-case tracking-normal text-[var(--color-muted)]/60">
+                <span className="ml-1.5 normal-case tracking-normal text-[var(--color-muted)]/85">
                   {t('optional')}
                 </span>
               </label>
@@ -293,7 +293,7 @@ export const ContactForm = () => {
                 )}
               >
                 <span className="text-sm text-[var(--color-ink-soft)]">{t('imagesHint')}</span>
-                <span className="text-xs text-[var(--color-muted)]">{t('imagesFormats')}</span>
+                <span className="text-xs text-[var(--color-ink-dim)]">{t('imagesFormats')}</span>
               </label>
 
               <input
@@ -347,7 +347,7 @@ export const ContactForm = () => {
             />
 
             <div className="mt-4 border-t border-white/6 pt-8">
-              <p className="mb-4 text-xs font-medium uppercase tracking-[0.08em] text-[var(--color-muted)]">
+              <p className="mb-4 text-xs font-medium uppercase tracking-[0.08em] text-[var(--color-ink-dim)]">
                 {t('quickReplyLabel')}
               </p>
 

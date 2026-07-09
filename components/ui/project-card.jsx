@@ -54,7 +54,7 @@ export const ProjectCard = ({ project, className, index = 0 }) => (
         </div>
 
         <div className="absolute bottom-5 left-5 right-5 text-white">
-          <p className="mb-1.5 text-xs uppercase tracking-[0.12em] text-white/60">
+          <p className="mb-1.5 text-xs uppercase tracking-[0.12em] text-white/85">
             {project.location}
           </p>
           <p className="text-lg font-medium leading-snug tracking-tight">

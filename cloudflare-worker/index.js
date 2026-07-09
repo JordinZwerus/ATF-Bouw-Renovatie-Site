@@ -1,5 +1,4 @@
 const ALLOWED_ORIGIN = 'https://atfbouwenrenovatie.nl';
-const PROJECT_TYPES = ['Badkamer', 'Toilet', 'Binnenrenovatie', 'Herstelwerk', 'Anders'];
 
 const cors = {
   'Access-Control-Allow-Origin': ALLOWED_ORIGIN,
@@ -41,7 +40,7 @@ export default {
       return json({ error: 'Ongeldige invoer.' }, 400);
     if (phone != null && phone !== '' && (typeof phone !== 'string' || phone.length > 30))
       return json({ error: 'Ongeldige invoer.' }, 400);
-    if (!projectType || !PROJECT_TYPES.includes(projectType))
+    if (!projectType || typeof projectType !== 'string' || projectType.trim().length < 1 || projectType.length > 100)
       return json({ error: 'Ongeldige invoer.' }, 400);
     if (!message || typeof message !== 'string' || message.length < 1 || message.length > 5000)
       return json({ error: 'Ongeldige invoer.' }, 400);

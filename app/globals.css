@@ -1,4 +1,3 @@
-@import url('https://fonts.googleapis.com/css2?family=Barlow:wght@300;400;500;600&family=Instrument+Serif:ital@0;1&display=swap');
 @import 'tailwindcss';
 
 :root {
@@ -29,7 +28,7 @@
   --success-bg: #E4F2EA;
   --warning:    #B27A0F;
   --warning-bg: #F6EBD4;
-  --error:      #B33A3A;
+  --error:      #E5484D;
   --error-bg:   #F6E2E2;
   --info:       #2C6E91;
   --info-bg:    #DCEAF1;
@@ -37,9 +36,9 @@
   --color-bg:           var(--primary);
   --color-bg-warm:      #111009;
   --color-ink:          var(--secondary-lighter);
-  --color-ink-soft:     rgba(245, 239, 224, 0.62);
-  --color-ink-dim:      rgba(245, 239, 224, 0.45);
-  --color-muted:        rgba(245, 239, 224, 0.38);
+  --color-ink-soft:     rgba(245, 239, 224, 0.88);
+  --color-ink-dim:      rgba(245, 239, 224, 0.74);
+  --color-muted:        rgba(245, 239, 224, 0.62);
   --color-accent:       var(--secondary);
   --color-accent-dark:  var(--secondary-dark);
   --color-accent-light: var(--secondary-light);
@@ -88,14 +87,14 @@
   --color-info:       var(--info);
   --color-info-bg:    var(--info-bg);
 
-  --font-sans: 'Barlow', var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-barlow), var(--font-inter), ui-sans-serif, system-ui, sans-serif;
 }
 
 @layer base {
   html {
     background: var(--color-bg);
     color: var(--color-ink);
-    font-family: 'Barlow', var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+    font-family: var(--font-barlow), var(--font-inter), ui-sans-serif, system-ui, sans-serif;
     font-weight: 400;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
@@ -111,7 +110,7 @@
   h2,
   h3,
   h4 {
-    font-family: var(--font-inter), 'Barlow', ui-sans-serif, system-ui, sans-serif;
+    font-family: var(--font-inter), var(--font-barlow), ui-sans-serif, system-ui, sans-serif;
     letter-spacing: -0.035em;
     font-weight: 600;
   }

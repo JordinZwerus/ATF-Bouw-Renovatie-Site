@@ -125,7 +125,7 @@
       "emailInvalid": "Vul een geldig e-mailadres in",
       "emailTooLong": "E-mailadres is te lang",
       "phoneTooLong": "Telefoonnummer is te lang",
-      "projectTypeRequired": "Kies een type project",
+      "projectTypeRequired": "Vul een type project in",
       "messageRequired": "Vul een bericht in",
       "messageTooLong": "Bericht is te lang"
     },

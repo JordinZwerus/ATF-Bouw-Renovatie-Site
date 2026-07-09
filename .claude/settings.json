@@ -6,7 +6,9 @@
       "Bash(node screenshot.js)",
       "Bash(node seams.js)",
       "Bash(magick -version)",
-      "Bash(node seams2.js)"
+      "Bash(node seams2.js)",
+      "Bash(npm run *)",
+      "Bash(git status *)"
     ]
   }
 }

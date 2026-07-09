@@ -39,7 +39,7 @@ export const Nav = () => {
                   href={href}
                   className={cn(
                     'block rounded-full px-4 py-1.5 text-[11px] font-medium uppercase tracking-[0.12em] transition-all duration-200',
-                    isActive ? 'bg-white/10 text-white' : 'text-white/65 hover:text-white'
+                    isActive ? 'bg-white/10 text-white' : 'text-white/85 hover:text-white'
                   )}
                 >
                   {label}
@@ -82,7 +82,7 @@ export const Nav = () => {
                   <Link
                     href={href}
                     onClick={close}
-                    className="block rounded-xl px-4 py-3 text-base tracking-tight text-white/75 transition-all hover:bg-white/5 hover:text-white"
+                    className="block rounded-xl px-4 py-3 text-base tracking-tight text-white/90 transition-all hover:bg-white/5 hover:text-white"
                   >
                     {label}
                   </Link>

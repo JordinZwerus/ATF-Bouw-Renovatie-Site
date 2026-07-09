@@ -81,7 +81,7 @@ export const Hero = () => {
             href="/projecten"
             variant="ghost"
             size="lg"
-            className="group liquid-glass px-7 text-white/75 hover:text-white"
+            className="group liquid-glass px-7 text-white/90 hover:text-white"
           >
             {t('ctaSecondary')}
             <ArrowRight size={14} className="transition-transform duration-300 group-hover:translate-x-1" />
@@ -101,7 +101,7 @@ export const Hero = () => {
         className="absolute bottom-8 left-1/2 flex -translate-x-1/2 flex-col items-center gap-2"
         aria-hidden
       >
-        <span className="text-[10px] font-medium uppercase tracking-[0.18em] text-white/25">
+        <span className="text-[10px] font-medium uppercase tracking-[0.18em] text-white/55">
           {t('scroll')}
         </span>
         <motion.span
