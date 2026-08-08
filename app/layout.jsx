@@ -1,4 +1,5 @@
 import { Barlow, Inter } from 'next/font/google';
+import Script from 'next/script';
 import './globals.css';
 import { NextIntlClientProvider } from 'next-intl';
 import { getMessages, setRequestLocale } from 'next-intl/server';
@@ -67,6 +68,15 @@ export default async function RootLayout({ children }) {
   return (
     <html lang="nl" className={`${inter.variable} ${barlow.variable} h-full antialiased`}>
       <body className="min-h-full flex flex-col bg-[var(--color-bg)] text-[var(--color-ink)]">
+        <Script src="https://www.googletagmanager.com/gtag/js?id=G-RE3WKX8ZR6" strategy="afterInteractive" />
+        <Script id="google-analytics" strategy="afterInteractive">
+          {`
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+            gtag('config', 'G-RE3WKX8ZR6');
+          `}
+        </Script>
         <Grain />
         <NextIntlClientProvider locale="nl" messages={messages}>
           <Nav />
