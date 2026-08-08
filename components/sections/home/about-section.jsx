@@ -6,13 +6,13 @@ import { useTranslations } from 'next-intl';
 import { EASING } from '@/lib/utils';
 
 const PHOTO_SRCS = [
-  '/profile/IMG_4165.jpeg',
-  '/profile/IMG_4222.jpeg',
-  '/profile/IMG_4224.jpeg',
-  '/profile/IMG_4244.jpeg',
-  '/profile/IMG_4274.jpeg',
-  '/profile/IMG_4288.jpeg',
-  '/profile/IMG_4302.jpeg',
+  '/profile/IMG_4165.webp',
+  '/profile/IMG_4222.webp',
+  '/profile/IMG_4224.webp',
+  '/profile/IMG_4244.webp',
+  '/profile/IMG_4274.webp',
+  '/profile/IMG_4288.webp',
+  '/profile/IMG_4302.webp',
 ];
 
 export const AboutSection = () => {
