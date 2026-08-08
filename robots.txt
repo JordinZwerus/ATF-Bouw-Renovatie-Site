@@ -1,0 +1,5 @@
+User-Agent: *
+Allow: /
+
+Host: https://atfbouwenrenovatie.nl
+Sitemap: https://atfbouwenrenovatie.nl/sitemap.xml
